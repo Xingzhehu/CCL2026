@@ -1,0 +1,23 @@
+{
+  "mgbie_stage1_ner": {
+    "file_name": "train/stage1_ner_sharegpt.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output"
+    }
+  },
+  "mgbie_stage2_relation": {
+    "file_name": "train/stage2_relation_sharegpt.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output"
+    }
+  },
+  "mgbie_stage3_joint": {
+    "file_name": "train/stage3_joint_sharegpt.json",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output"
+    }
+  }
+}

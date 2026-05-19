@@ -1,0 +1,35 @@
+{
+  "stage1_ner": {
+    "total_score": 0.325551391229839,
+    "entity_score": 0.6431561916960776,
+    "entity_precision": 0.670096463022508,
+    "entity_recall": 0.6172985781990521,
+    "entity_f1": 0.6426148627813753,
+    "relation_score": 0.11381485758567991,
+    "relation_precision": 0.10514541387024609,
+    "relation_recall": 0.12319790301441677,
+    "relation_f1": 0.11345805672902837
+  },
+  "stage2_relation": {
+    "total_score": 0.3194545859100739,
+    "entity_score": 0.5944092919832624,
+    "entity_precision": 0.7081581160639192,
+    "entity_recall": 0.49881516587677727,
+    "entity_f1": 0.5853319429961765,
+    "relation_score": 0.1361514485279482,
+    "relation_precision": 0.18333333333333332,
+    "relation_recall": 0.10091743119266056,
+    "relation_f1": 0.13017751479289943
+  },
+  "stage3_joint": {
+    "total_score": 0.41574002735874227,
+    "entity_score": 0.6801006852513318,
+    "entity_precision": 0.7337931034482759,
+    "entity_recall": 0.6303317535545023,
+    "entity_f1": 0.6781389420012747,
+    "relation_score": 0.23949958876368263,
+    "relation_precision": 0.28413284132841327,
+    "relation_recall": 0.2018348623853211,
+    "relation_f1": 0.2360153256704981
+  }
+}

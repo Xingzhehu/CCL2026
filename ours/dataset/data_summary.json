@@ -1,0 +1,63 @@
+{
+  "source_file": "ours\\dataset\\train.json",
+  "train_local": {
+    "records": 800,
+    "entities": {
+      "CROP": 564,
+      "QTL": 324,
+      "MRK": 147,
+      "BM": 236,
+      "GENE": 686,
+      "TRT": 1305,
+      "ABS": 393,
+      "CROSS": 37,
+      "CHR": 184,
+      "VAR": 527,
+      "BIS": 72,
+      "GST": 61
+    },
+    "relations": {
+      "CON": 319,
+      "USE": 79,
+      "LOI": 436,
+      "AFF": 468,
+      "HAS": 240,
+      "OCI": 40
+    }
+  },
+  "dev_local": {
+    "records": 200,
+    "entities": {
+      "TRT": 492,
+      "VAR": 176,
+      "CROP": 211,
+      "BIS": 35,
+      "GST": 22,
+      "ABS": 139,
+      "GENE": 254,
+      "BM": 95,
+      "CHR": 81,
+      "QTL": 109,
+      "MRK": 57,
+      "CROSS": 21
+    },
+    "relations": {
+      "CON": 134,
+      "HAS": 103,
+      "OCI": 28,
+      "USE": 46,
+      "AFF": 224,
+      "LOI": 228
+    }
+  },
+  "curriculum_files": {
+    "stage1_ner_sharegpt.json": 1184,
+    "stage2_relation_sharegpt.json": 1224,
+    "stage3_joint_sharegpt.json": 800
+  },
+  "notes": {
+    "stage1": "NER curriculum with low-frequency entity oversampling.",
+    "stage2": "Relation curriculum with gold entities and low-frequency relation oversampling.",
+    "stage3": "Joint extraction curriculum without low-frequency oversampling."
+  }
+}

@@ -1,0 +1,33 @@
+model_name_or_path: /data/share/Qwen2.5-7B-Instruct
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_target: all
+lora_rank: 32
+lora_alpha: 64
+lora_dropout: 0.05
+
+bf16: true
+cutoff_len: 2048
+overwrite_cache: true
+preprocessing_num_workers: 8
+
+dataset_dir: /data/250010072/zlh/zlh_ch/CCL2026-MGBIE/ours/dataset
+dataset: mgbie_stage3_joint
+template: qwen
+
+output_dir: /data/250010072/zlh/zlh_ch/CCL2026-MGBIE/ours/outputs/curriculum_lora/stage3_joint
+logging_steps: 10
+save_strategy: "no"
+save_only_model: true
+overwrite_output_dir: true
+plot_loss: false
+report_to: none
+
+per_device_train_batch_size: 8
+gradient_accumulation_steps: 2
+learning_rate: 5.0e-5
+num_train_epochs: 2
+lr_scheduler_type: cosine
+warmup_ratio: 0.03
+adapter_name_or_path: /data/250010072/zlh/zlh_ch/CCL2026-MGBIE/ours/outputs/curriculum_lora/stage2_relation

@@ -1,0 +1,14 @@
+{
+  "model_name_or_path": "/data/share/Qwen2.5-7B-Instruct",
+  "dataset_dir": "/data/250010072/zlh/zlh_ch/CCL2026-MGBIE/ours/dataset",
+  "stage_checkpoints": {
+    "stage1_ner": "/data/250010072/zlh/zlh_ch/CCL2026-MGBIE/ours/outputs/curriculum_lora/stage1_ner",
+    "stage2_relation": "/data/250010072/zlh/zlh_ch/CCL2026-MGBIE/ours/outputs/curriculum_lora/stage2_relation",
+    "stage3_joint": "/data/250010072/zlh/zlh_ch/CCL2026-MGBIE/ours/outputs/curriculum_lora/stage3_joint"
+  },
+  "configs": {
+    "stage1_ner": "/data/250010072/zlh/zlh_ch/CCL2026-MGBIE/ours/code/generated_llamafactory/stage1_ner.yaml",
+    "stage2_relation": "/data/250010072/zlh/zlh_ch/CCL2026-MGBIE/ours/code/generated_llamafactory/stage2_relation.yaml",
+    "stage3_joint": "/data/250010072/zlh/zlh_ch/CCL2026-MGBIE/ours/code/generated_llamafactory/stage3_joint.yaml"
+  }
+}
